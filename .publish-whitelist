@@ -1,0 +1,15 @@
+# neko-browser publish whitelist
+# Only files matching these patterns will be synced from working dir
+package.json
+tsconfig.json
+vitest.config.ts
+# staging keeps its own .gitignore because the public package ships dist/
+=.gitignore
+README.md
+LICENSE
+src/**
+test/**
+tests/**
+assets/**
+# dist/ is the build output that main and bin point to, so it must be published
+dist/**
